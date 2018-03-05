@@ -1,1 +1,1 @@
-Welcome to the Semestro-Projektas wiki!
+Sveiki atvykę į mūsų semestro projekto wiki!
